@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    /* border: 1px solid red; */
+}
+
+body {
+    background-color: #feffff;
+}
+
+.main {
+    display: flex;
+    max-height: 100vh;
+    height: 100vh;
+    background-color: #111214;
+    padding: 15px;
+    gap: 15px;
+}
+
+.sidebar {
+    min-width: 300px;
+    background-color: #111214;
+    max-height: 100vh;
+}
+
+.container {
+    max-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 15px;
+    background-color: #feffff;
+    padding: 15px;
+    
+}
+
+.header {
+    padding-top: 40px;
+    padding-left: 15px;
+}
+
+.content {
+    overflow: auto;
+    padding-left: 15px;
+}
+
+/* TABLE STYLES */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid #ddd;
+    padding: 8px;
+    color: #454444;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+
+tr:hover {background-color: #ddd;}
+
+th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #6729fe;
+    color: #fff;
+}
+
+/* FORM STYLES */
+
+input {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.form-wrapper form {
+    display: flex;
+    gap: 10px;
+}
+
+.form-wrapper form div, .form-wrapper form button, .form-wrapper input {
+    width: 100%;
+}
+
+.form-wrapper form button {
+    background-color: #6729fe;
+    border: none;
+    color: #fff;
+}
+
+.action-btn {
+    display: flex;
+    gap: 5px;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    font-weight: bold;
+}
+
+.delete-btn {
+    background-color: #f6c8ca;
+    color: #cd9097;
+}
+
+.edit-btn {
+    background-color: #c9faeb;
+    color: #75ab9b;
+}
